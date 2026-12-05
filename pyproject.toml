@@ -6,7 +6,7 @@ members = ["checker"]
 knowledge-bus = { workspace = true }
 
 [dependency-groups]
-dev = ["knowledge-bus", "pytest>=8.0", "PyYAML==6.0.3", "ruff"]
+dev = ["knowledge-bus", "pytest>=8.0", "PyYAML==6.0.4", "ruff"]
 
 [tool.pytest.ini_options]
 testpaths = ["checker/tests", "tools/release", "tools/plugin", "tools/evals", "tools/research"]
